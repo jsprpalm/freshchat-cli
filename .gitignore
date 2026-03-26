@@ -1,0 +1,13 @@
+.DS_Store
+
+.env
+CLAUDE.md
+TODO.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Export output
+export/
